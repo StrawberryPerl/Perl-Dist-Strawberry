@@ -581,7 +581,7 @@
             'fftw'    => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_fftw-3.3.11-bin_20260914.zip',
             'gnuplot' => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_gnuplot-6.0.0-bin_20260914.zip',
             'gsl'     => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_gsl-2.7.1-bin_20260914.zip',
-            'hdf4'    => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_hdf-4.4.0-bin_20260914.zip',
+            'hdf4'    => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_hdf-4.4.0-bin_20260919.zip',
             'hdf5'    => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_hdf5-2.2.0-bin_20260914.zip',
             'plplot'  => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_plplot-5.15.0-bin_20260914.zip',
             'libaec'  => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_libaec-1.1.7-bin_20260914.zip',
