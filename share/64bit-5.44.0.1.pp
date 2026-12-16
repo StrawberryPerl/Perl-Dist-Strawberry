@@ -25,40 +25,40 @@
             'gcc-toolchain' => { url => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/winlibs_gcc16.2_UCRT_POSIX.zip', install_to => 'c' },
             'patch'         => '<package_url>/kmx/64_tools/64bit_patch-2.5.9-7-bin_20100110_UAC.zip',
             #  gcc16 libs 
-            'bzip2'         => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_bzip2-1.0.8-bin_20260914.zip',
-            'db'            => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_db-6.2.38-bin_20260914.zip',
-            'expat'         => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_expat-2.8.4-bin_20260914.zip',
-            'fontconfig'    => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_fontconfig-2.18.3-bin_20260914.zip',
-            'freeglut'      => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_freeglut-3.8.0-bin_20260914.zip',
-            'freetype'      => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_freetype-2.14.3-bin_20260914.zip',
-            'fribidi'       => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_fribidi-1.0.16-bin_20260914.zip',
-            'gdb'           => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_gdb-17.2-bin_20260916b.zip',
-            'gdbm'          => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_gdbm-1.26-bin_20260914.zip',
-            'giflib'        => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_giflib-6.1.3-bin_20260914.zip',
-            'gmp'           => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_gmp-6.3.0-bin_20260914.zip',
-            'graphite2'     => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_graphite2-1.3.15-bin_20260914.zip',
-            'harfbuzz'      => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_harfbuzz-14.4.0-bin_20260914.zip',
-            'jpeg'          => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_jpeg-10-bin_20260914.zip',
-            'libffi'        => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_libffi-3.8.0-bin_20260914.zip',
-            'libgd'         => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_libgd-2.3.3-bin_20260914.zip',
-            'libiconv'      => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_libiconv-1.19-bin_20260914.zip',
-            'libidn2'       => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_libidn2-2.3.8-bin_20260914.zip',
-            'libpng'        => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_libpng-1.6.58-bin_20260914.zip',
-            'libssh2'       => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_libssh2-1.11.0-bin_20260914.zip',
-            'libunistring'  => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_libunistring-1.4.2-bin_20260914.zip',
-            'libwebp'       => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_libwebp-1.6.0-bin_20260914.zip',
-            'libxml2'       => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_libxml2-2.15.4-bin_20260914.zip',
-            'libxslt'       => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_libxslt-v1.1.45-bin_20260914.zip',
-            'mpc'           => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_mpc-1.4.1-bin_20260914.zip',
-            'mpfr'          => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_mpfr-4.2.2-bin_20260914.zip',
-            'openssl'       => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_openssl-3.6.3-bin_20260914.zip',
-            'postgresql'    => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_postgresql-18.6-bin_20260914.zip',
-            'readline'      => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_readline-8.3-bin_20260914.zip',
-            'termcap'       => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_termcap-1.3.1-bin_20260914.zip',
-            'tiff'          => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_tiff-4.7.2-bin_20260914.zip',
-            'xz'            => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_xz-5.8.3-bin_20260914.zip',
-            'zlib'          => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_zlib-1.3.2-bin_20260914.zip',            
-        },
+                'bzip2'         => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_bzip2-1.0.8-bin_20260914.zip',
+                'db'            => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_db-6.2.38-bin_20260914.zip',
+                'expat'         => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_expat-2.8.4-bin_20260914.zip',
+                'fontconfig'    => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_fontconfig-2.18.3-bin_20260914.zip',
+                'freeglut'      => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_freeglut-3.8.0-bin_20260914.zip',
+                'freetype'      => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_freetype-2.14.3-bin_20260914.zip',
+                'fribidi'       => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_fribidi-1.0.16-bin_20260914.zip',
+                'gdb'           => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_gdb-17.2-bin_20260916b.zip',
+                'gdbm'          => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_gdbm-1.26-bin_20260914.zip',
+                'giflib'        => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_giflib-6.1.3-bin_20260914.zip',
+                'gmp'           => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_gmp-6.3.0-bin_20260914.zip',
+                'graphite2'     => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_graphite2-1.3.15-bin_20260914.zip',
+                'harfbuzz'      => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_harfbuzz-14.4.0-bin_20260914.zip',
+                'jpeg'          => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_jpeg-10-bin_20260914.zip',
+                'libffi'        => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_libffi-3.8.0-bin_20260914.zip',
+                'libgd'         => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_libgd-2.3.3-bin_20260914.zip',
+                'libiconv'      => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_libiconv-1.19-bin_20260914.zip',
+                'libidn2'       => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_libidn2-2.3.8-bin_20260914.zip',
+                'libpng'        => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_libpng-1.6.58-bin_20260914.zip',
+                'libssh2'       => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_libssh2-1.11.0-bin_20260914.zip',
+                'libunistring'  => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_libunistring-1.4.2-bin_20260914.zip',
+                'libwebp'       => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_libwebp-1.6.0-bin_20260914.zip',
+                'libxml2'       => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_libxml2-2.15.4-bin_20260914.zip',
+                'libxslt'       => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_libxslt-v1.1.45-bin_20260914.zip',
+                'mpc'           => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_mpc-1.4.1-bin_20260914.zip',
+                'mpfr'          => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_mpfr-4.2.2-bin_20260914.zip',
+                'openssl'       => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_openssl-3.6.3-bin_20260914.zip',
+                'postgresql'    => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_postgresql-18.6-bin_20260914.zip',
+                'readline'      => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_readline-8.3-bin_20260914.zip',
+                'termcap'       => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_termcap-1.3.1-bin_20260914.zip',
+                'tiff'          => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_tiff-4.7.2-bin_20260914.zip',
+                'xz'            => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_xz-5.8.3-bin_20260914.zip',
+                'zlib'          => '<gh_package_url>/extlibs_gcc16.2_UCRT_20260917/64bit_zlib-1.3.2-bin_20260914.zip',            
+            },
     },
     ### NEXT STEP ###########################
     {
@@ -167,7 +167,7 @@
             # gdbm / db related
             qw/ BerkeleyDB DB_File DBM::Deep/,
 
-            { module=>'Socket',  ignore_uptodate => 1 },  #  reinstall: https://github.com/StrawberryPerl/Perl-Dist-Strawberry/issues/221
+            #  { module=>'Socket',  ignore_uptodate => 1 },  #  reinstall: https://github.com/StrawberryPerl/Perl-Dist-Strawberry/issues/221
 
             #removed from core in 5.20
             qw/ Module::Build /,
@@ -179,6 +179,7 @@
             qw/ File::CheckTree Log::Message Module::Pluggable Object::Accessor Text::Soundex Term::UI /,
             'Tree-DAG_Node',  #  1.33 failed tests, fixed in 1.34
 
+            #  See also https://github.com/StrawberryPerl/Perl-Dist-Strawberry/issues/92
             'Pod::Parser',
             # qw /Pod::Latex/, #  disabled - https://github.com/StrawberryPerl/Perl-Dist-Strawberry/issues/75
 
@@ -265,7 +266,6 @@
             { module => 'https://github.com/StrawberryPerl/Perl-Dist-Strawberry/releases/download/dev_20230318/Socket6-0.29_02.tar.gz' },
             qw/ IO::Socket::IP IO::Socket::INET6 IO::Socket::Socks /,
             # EV4.32 + perl-5.30 fails XXX-FIXME
-            { module=>'HTTP-Server-Simple', env => { 'HARNESS_SUBCLASS'=>'TAP::Harness::Restricted', 'HARNESS_SKIP'=>'t/04cgi.t' } },  #  intermittent connection failures, passes otherwise
             { module=>'<package_url>/kmx/perl-modules-patched/Crypt-SSLeay-0.72_patched.tar.gz' }, #XXX-FIXME
             { module=>'Mojolicious', env=>{ 'HARNESS_SUBCLASS'=>'TAP::Harness::Restricted', 'HARNESS_SKIP'=>'t/mojolicious/websocket_lite_app.t t/mojo/file.t' } }, #https://github.com/kraih/mojo/issues/1011, https://github.com/StrawberryPerl/Perl-Dist-Strawberry/issues/67
             { module=>'WWW::Mechanize', skiptest=>1 }, # tests hang
