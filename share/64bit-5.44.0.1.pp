@@ -224,7 +224,7 @@
             qw/ Sys::Syslog /,
 
             # term related
-            { module=>'Term::ReadKey', ignore_testfailure=>1 },
+            { module=>'Term::ReadKey', ignore_testfailure=>0 },
             { module=>'Term::ReadLine::Perl', env=>{ PERL_MM_NONINTERACTIVE=>1 } },
 
             # compression
