@@ -229,7 +229,7 @@
             { module=>'Term::ReadLine::Perl', env=>{ PERL_MM_NONINTERACTIVE=>1 } },
 
             # compression
-            { module=>'Archive::Zip', ignore_testfailure=>1 }, #XXX-TODO t/25_traversal.t
+            'Archive::Zip',
             qw/ IO-Compress-Lzma Compress-unLZMA Archive::Extract /,
 
         ]
