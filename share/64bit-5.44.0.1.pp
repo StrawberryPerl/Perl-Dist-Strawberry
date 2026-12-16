@@ -264,7 +264,7 @@
             # network
             # https://github.com/StrawberryPerl/Perl-Dist-Strawberry/issues/72
             { module => 'https://github.com/StrawberryPerl/Perl-Dist-Strawberry/releases/download/dev_20230318/Socket6-0.29_02.tar.gz' },
-            qw/ IO::Socket::IP IO::Socket::INET6 IO::Socket::Socks /,
+            qw/ IO::Socket::IP IO::Socket::Socks /,
             # EV4.32 + perl-5.30 fails XXX-FIXME
             #  disable Crypt::SSLeay - its POD indicates it should no longer be needed.
             #  { module=>'<package_url>/kmx/perl-modules-patched/Crypt-SSLeay-0.72_patched.tar.gz' }, #XXX-FIXME
