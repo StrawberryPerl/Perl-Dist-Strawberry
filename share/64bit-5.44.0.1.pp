@@ -288,7 +288,7 @@
             # data/text processing
             { module=>'IO::Stringy', env=>{ 'HARNESS_SUBCLASS'=>'TAP::Harness::Restricted', 'HARNESS_SKIP'=>'t/IO_InnerFile.t' } }, #https://rt.cpan.org/Public/Bug/Display.html?id=103895
             qw/ Text-Diff Text-Patch Text::CSV Text::CSV_XS Tie::Array::CSV Excel::Writer::XLSX Spreadsheet::WriteExcel Spreadsheet::ParseExcel /,
-            qw /Spreadsheet::ParseXLSX/,  #  currently failing BigMath tests: https://github.com/StrawberryPerl/Perl-Dist-Strawberry/issues/214
+            qw /Spreadsheet::ParseXLSX/,
 
         ]
     },
