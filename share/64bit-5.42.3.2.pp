@@ -149,10 +149,10 @@
             qw/ IPC-Run3 /,
 
             # LWP + TLS
-            { module=>'Net::SSLeay', ignore_testfailure=>1 }, # openssl-1.1.1 related
+            { module=>'Net::SSLeay', ignore_testfailure=>1 }, # ...but passes non-network tests these days
             { module=>'Mozilla::CA' }, # optional dependency of IO-Socket-SSL
             { module=>'IO::Socket::SSL', skiptest=>1, env=>{ 'HARNESS_SUBCLASS'=>'TAP::Harness::Restricted', 'HARNESS_SKIP'=>'t/nonblock.t t/mitm.t t/verify_fingerprint.t t/session_ticket.t t/sni_verify.t' } },
-            { module=>'LWP', skiptest=>1 }, # XXX-HACK: 6.08 is broken
+            { module=>'LWP', skiptest=>0 }, # seems to pass tests these days
             { module=>'LWP::Protocol::https', env=>{ 'HARNESS_SUBCLASS'=>'TAP::Harness::Restricted', 'HARNESS_SKIP'=>'t/https_proxy.t' } }, #https://rt.perl.org/Ticket/Display.html?id=132863
 
             # install cpanm as soon as possible
