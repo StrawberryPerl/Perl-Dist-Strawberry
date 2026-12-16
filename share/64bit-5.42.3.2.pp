@@ -239,7 +239,7 @@
         plugin => 'Perl::Dist::Strawberry::Step::InstallModules',
         modules => [
             # file related
-            { module=>'File-ShareDir-Install', ignore_testfailure=>1 }, #XXX-TODO-5.28
+            { module=>'File-ShareDir-Install', ignore_testfailure=>0 }, #XXX-TODO-5.28 but passes on 5.42.3
             { module=>'File::Copy::Recursive', ignore_testfailure=>1 }, #XXX-FAIL-5.32.1
             'File::Find::Rule',  #  new release June-2025
             qw/ File-HomeDir File-Listing File-ShareDir File-Which File::Map /,
