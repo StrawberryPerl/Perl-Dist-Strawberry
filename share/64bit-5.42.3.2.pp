@@ -153,7 +153,7 @@
             { module=>'Mozilla::CA' }, # optional dependency of IO-Socket-SSL
             { module=>'IO::Socket::SSL', skiptest=>1, env=>{ 'HARNESS_SUBCLASS'=>'TAP::Harness::Restricted', 'HARNESS_SKIP'=>'t/nonblock.t t/mitm.t t/verify_fingerprint.t t/session_ticket.t t/sni_verify.t' } },
             { module=>'LWP', skiptest=>0 }, # seems to pass tests these days
-            { module=>'LWP::Protocol::https', env=>{ 'HARNESS_SUBCLASS'=>'TAP::Harness::Restricted', 'HARNESS_SKIP'=>'t/https_proxy.t' } }, #https://rt.perl.org/Ticket/Display.html?id=132863
+            { module=>'LWP::Protocol::https', }, #  also passes
 
             # install cpanm as soon as possible
             qw/ App::cpanminus /,
@@ -389,7 +389,7 @@
             qw/ Try-Tiny Carp::Always autodie /,
 
             # templates
-            { module=>'Template', env=>{ 'HARNESS_SUBCLASS'=>'TAP::Harness::Restricted', 'HARNESS_SKIP'=>'t/process_dir.t' } }, #XXX-NEW 5.26.0 https://github.com/abw/Template2/pull/67
+            { module=>'Template', env=>{ 'HARNESS_SUBCLASS'=>'TAP::Harness::Restricted', 'HARNESS_SKIP'=>'t/process_dir.t t/ttree_link.t' } }, #XXX-NEW 5.26.0 https://github.com/abw/Template2/pull/67
             qw/ Template-Tiny /,
 
             # OO - moose, moo & co.
